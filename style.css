@@ -1,0 +1,60 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.agua {
+  position: absolute;
+  inset: 0;
+  height: 700px;
+  width: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.mask {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 15, 36, 0.548);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.tit {
+  font-size: 30px;
+  top: 50px;
+  height: 100px;
+  color: white;
+  position:relative;
+  text-align: center;
+  border-radius: 20px;
+  z-index: 3;
+}
+
+.tit p2 {
+  font-display: fallback;
+  font-family: 'Courier New', Courier, monospace;
+  margin-left: 150px;
+  margin-right: 150px;
+  font-size: 50px;
+}
+
+.botao {
+  font-size: 25px;
+  width: 160px;
+  height: 120px;
+  background-color: rgb(1, 143, 199);
+  color: rgba(255, 255, 255, 0.979);
+  border-radius: 25px;
+  position: absolute;
+  top: 400%;
+  left: 46%;
+
+}
+
+.botao :hover{
+background-color: rgb(131, 220, 255);
+}
