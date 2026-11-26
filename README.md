@@ -4,6 +4,9 @@ o projeto que foi desenvolvido faz parte do Objetivos de Desenvolvimento Sustent
 Sexto Lugar que diz : " Água Potável e Saneamento ".
 
 Redes Sociais : 
- Instagram : @soaresid.16
- WhatsApp : (32) 99980-5027
- Email : soaresid17@gmail.com
+
+Instagram : @soaresid.16
+
+WhatsApp : (32) 99980-5027
+
+Email : soaresid17@gmail.com
