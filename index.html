@@ -1,27 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto ODS ONU</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Água Potável e Saneamento | ODS 6</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="mask"></div>
-    <div class="tit">
-        <h1>Água Potável e Saneamento.</h1>
-        <br>
-        <p>
-    <div class="mask2">
 
+  <!-- MENU (fica fixo no topo) -->
+  <nav class="menu">
+    <a href="#inicio" class="menu-logo">ODS 6</a>
+    <div class="menu-links">
+      <a href="#problema">O problema</a>
+      <a href="#dados">Dados</a>
+      <a href="#metas">Metas</a>
+      <a href="#acoes">O que fazer</a>
     </div>
-<p2> Água Potável e Saneamento Básico não deviam depender do lugar que você mora. </p2>
-    <a href="agua.html" class="botao"><p>Saiba Mais</p></a>
+  </nav>
+
+  <!-- HERO: sua parte inicial, com vídeo de fundo -->
+  <section class="hero" id="inicio">
+    <video autoplay muted loop playsinline class="video-fundo">
+      <source src="https://www.pexels.com/pt-br/download/video/36499591/" type="video/mp4">
+    </video>
+    <div class="escurecer"></div>
+
+    <div class="conteudo">
+      <h1>Água Potável e Saneamento.</h1>
+      <p>Água Potável e Saneamento Básico não deviam depender do lugar que você mora.</p>
+      <a href="#problema" class="btn">Saiba Mais</a>
     </div>
-    <div class="mask">
+  </section>
+
+  <!-- O PROBLEMA -->
+  <section class="secao" id="problema">
+    <h2>O problema</h2>
+    <p>
+      Abrir a torneira e sair água limpa parece normal, mas não é a realidade de
+      todo mundo. Uma em cada quatro pessoas no planeta ainda não tem acesso a
+      água potável gerenciada de forma segura, ou seja, água livre de
+      contaminação e disponível quando é preciso.
+    </p>
+    <p>
+      Sem saneamento, esgoto e lixo contaminam rios e poços. O resultado são
+      doenças que poderiam ser evitadas, crianças fora da escola e famílias
+      gastando horas por dia só para buscar água.
+    </p>
+    <p>
+      Por isso a ONU criou o <strong>Objetivo de Desenvolvimento Sustentável 6</strong>:
+      garantir água potável e saneamento para todas as pessoas até 2030.
+    </p>
+  </section>
+
+  <!-- DADOS -->
+  <section class="secao secao-clara" id="dados">
+    <h2>Os números no mundo</h2>
+
+    <div class="dados">
+      <div class="dado">
+        <span class="numero">2,1 bilhões</span>
+        <p>de pessoas sem acesso a água potável gerenciada de forma segura.</p>
+      </div>
+      <div class="dado">
+        <span class="numero">3,4 bilhões</span>
+        <p>de pessoas sem saneamento gerenciado de forma segura.</p>
+      </div>
+      <div class="dado">
+        <span class="numero">354 milhões</span>
+        <p>de pessoas ainda fazem as necessidades a céu aberto.</p>
+      </div>
     </div>
-    <video class="agua" src="agua.mp4" loop autoplay muted></video>
-    <div class="cont">
-    </div>
+
+    <p class="fonte">Dados de 2024. Fonte: OMS/UNICEF (JMP), relatório publicado em 2025.</p>
+  </section>
+
+  <!-- METAS -->
+  <section class="secao" id="metas">
+    <h2>As metas do ODS 6</h2>
+    <p>O objetivo é dividido em seis metas principais, para cumprir até 2030:</p>
+
+    <ul class="metas">
+      <li><strong>6.1</strong> Acesso universal e justo à água potável e segura.</li>
+      <li><strong>6.2</strong> Saneamento e higiene para todos, acabando com a defecação a céu aberto.</li>
+      <li><strong>6.3</strong> Melhorar a qualidade da água, reduzindo a poluição.</li>
+      <li><strong>6.4</strong> Usar a água com mais eficiência e evitar a escassez.</li>
+      <li><strong>6.5</strong> Gerir os recursos hídricos de forma integrada.</li>
+      <li><strong>6.6</strong> Proteger e recuperar rios, lagos, nascentes e florestas ligadas à água.</li>
+    </ul>
+  </section>
+
+  <!-- O QUE FAZER -->
+  <section class="secao secao-clara" id="acoes">
+    <h2>O que você pode fazer</h2>
+
+    <ul class="acoes">
+      <li>
+        <h3>Economize água</h3>
+        <p>Feche a torneira ao escovar os dentes e conserte vazamentos.</p>
+      </li>
+      <li>
+        <h3>Descarte do jeito certo</h3>
+        <p>Óleo de cozinha e lixo não vão no ralo nem no rio.</p>
+      </li>
+      <li>
+        <h3>Cobre e participe</h3>
+        <p>Descubra como está o saneamento do seu bairro e cobre melhorias do poder público.</p>
+      </li>
+      <li>
+        <h3>Compartilhe a informação</h3>
+        <p>Quanto mais gente souber do problema, mais ele ganha atenção.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <p>Projeto sobre o ODS 6 da ONU: Água Potável e Saneamento.</p>
+    <p class="fonte">
+      Fontes:
+      <a href="https://data.unicef.org/resources/jmp-report-2025/" target="_blank" rel="noopener">OMS/UNICEF JMP 2025</a> e
+      <a href="https://brasil.un.org/pt-br/sdgs/6" target="_blank" rel="noopener">ONU Brasil, ODS 6</a>.
+    </p>
+    <p3>Desenvolvedor :  <p2><strong>Daniel Soares Rodrigues</strong></p2></p3>
+  </footer>
+
 </body>
 </html>

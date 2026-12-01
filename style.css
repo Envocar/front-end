@@ -1,65 +1,238 @@
+/* ---------- BASE ---------- */
 * {
-  border: 0;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.agua {
-  position: absolute;
-  inset: 0;
-  height: 700px;
-  width: 100%;
-  object-fit: cover;
-  z-index: 1;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px; /* evita que o menu fixo cubra o título da seção */
 }
 
-.mask {
+body {
+  background-color: #2f3b4e;
+  color: #e8eef5;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* ---------- MENU ---------- */
+.menu {
   position: fixed;
-  inset: 0;
-  background-color: rgba(0, 15, 36, 0.548);
-  z-index: 2;
-  pointer-events: none;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 5%;
+  background: rgba(10, 61, 98, 0.85);
+  backdrop-filter: blur(6px);
 }
 
-.tit {
-  font-size: 30px;
-  top: 50px;
-  height: 100px;
-  color: white;
-  position:relative;
-  text-align: center;
-  border-radius: 20px;
-  z-index: 3;
-}
-
-.tit p2 {
-  font-display: fallback;
-  font-family: 'Courier New', Courier, monospace;
-  margin-left: 10px;
-  margin-right: 10px;
-  font-size: 50px;
-}
-
-.botao {
-  padding: 35px;
-  display: inline=b;
+.menu-logo {
+  color: #26bde2;
+  font-weight: bold;
+  font-size: 1.2rem;
   text-decoration: none;
-  font-size: 25px;
-  background: linear-gradient(to bottom, rgb(28, 191, 255), rgb(135, 221, 255));
-  color: rgba(255, 255, 255, 0.979);
-  border-radius: 25px;
-  position: absolute;
-  top: 400%;
-  left: 46%;
-
 }
 
-.botao :hover {
-  padding: 35px;
-  border-radius: 25px;
-  background: linear-gradient(to bottom, rgb(0, 0, 0), rgb(0, 0, 0));
-  transform: scale(1.05);
+.menu-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
 
+.menu-links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.menu-links a:hover {
+  background: #26bde2;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;       /* cria uma "camada" só para o hero */
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-fundo,
+.escurecer {
+  position: absolute;       /* acompanha o hero, não a tela toda */
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-fundo {
+  object-fit: cover;
+  z-index: -2;
+}
+
+.escurecer {
+  background: rgba(10, 61, 98, 0.6);
+  z-index: -1;
+}
+
+.conteudo {
+  text-align: center;
+  color: white;
+  padding: 100px 20px 60px;
+  max-width: 1000px;
+}
+
+.conteudo h1 {
+  font-family: Calibri, "Segoe UI", sans-serif;
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.conteudo p {
+  font-family: "Courier New", monospace;
+  font-size: clamp(1.1rem, 2.5vw, 1.8rem);
+  margin-bottom: 60px;
+}
+
+/* ---------- BOTÃO ---------- */
+.btn {
+  display: inline-block;
+  padding: 18px 36px;
+  color: white;
+  text-decoration: none;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #1ab9ff, #7fd8ff);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 20px rgba(38, 189, 226, 0.5);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ---------- SEÇÕES ---------- */
+.secao {
+  padding: 90px 5%;
+}
+
+.secao > * {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.secao-clara {
+  background-color: #0a3d62;
+}
+
+.secao h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: #26bde2;
+  margin-bottom: 24px;
+}
+
+.secao p {
+  margin-bottom: 16px;
+}
+
+/* ---------- DADOS ---------- */
+.secao > .dados {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.numero {
+  display: block;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  font-weight: bold;
+  color: #7fd8ff;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.fonte {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ---------- METAS ---------- */
+.metas {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.metas li {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.metas strong {
+  color: #26bde2;
+  margin-right: 10px;
+}
+
+/* ---------- AÇÕES ---------- */
+.secao > .acoes {
+  max-width: 1000px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.acoes h3 {
+  color: #7fd8ff;
+  margin-bottom: 6px;
+}
+
+/* ---------- RODAPÉ ---------- */
+.rodape {
+  text-align: center;
+  padding: 36px 5%;
+  background: #07263d;
+}
+
+.rodape a {
+  color: #26bde2;
+}
+
+/* ---------- CELULAR ---------- */
+@media (max-width: 600px) {
+  .menu {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .menu-links a {
+    padding: 4px 10px;
+    font-size: 0.9rem;
+  }
+  html {
+    scroll-padding-top: 100px;
+  }
+}
+
+/* respeita quem desativa animações no sistema */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
 }
