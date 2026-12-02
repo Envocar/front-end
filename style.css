@@ -236,3 +236,72 @@ body {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- NOVAS PARTES ---------- */
+.secao h3 {
+  color: #7fd8ff;
+  font-size: 1.3rem;
+  margin: 36px auto 12px;
+}
+
+.secao > .lista-simples,
+.secao > .linha-tempo {
+  list-style: none;
+}
+
+.lista-simples li {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Soluções e melhorias em colunas */
+.secao > .grade,
+.secao > .melhorias {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.solucao,
+.melhorias article {
+  padding: 4px 0 4px 20px;
+  border-left: 4px solid #26bde2;
+}
+
+.solucao h3,
+.melhorias h3 {
+  margin-top: 0;
+}
+
+.melhorias strong {
+  color: #26bde2;
+}
+
+/* Linha do tempo (é uma sequência de verdade) */
+.linha-tempo {
+  border-left: 3px solid #26bde2;
+  padding-left: 24px;
+}
+
+.linha-tempo li {
+  padding: 8px 0;
+}
+
+.linha-tempo strong {
+  display: inline-block;
+  min-width: 56px;
+  color: #7fd8ff;
+  font-size: 1.1rem;
+}
+
+#conclusao .btn {
+  margin-top: 20px;
+}
+
+.secao > .conclusao {
+  margin-top: 50px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}

@@ -3,126 +3,158 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projeto sobre a ODS 6 da ONU: Água Potável e Saneamento.">
   <title>Água Potável e Saneamento | ODS 6</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- MENU (fica fixo no topo) -->
   <nav class="menu">
     <a href="#inicio" class="menu-logo">ODS 6</a>
     <div class="menu-links">
-      <a href="#problema">O problema</a>
-      <a href="#dados">Dados</a>
-      <a href="#metas">Metas</a>
-      <a href="#acoes">O que fazer</a>
+      <a href="#ods">ODS escolhida</a>
+      <a href="#problema">Problemática</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#melhorias">Melhorias</a>
     </div>
   </nav>
 
-  <!-- HERO: sua parte inicial, com vídeo de fundo -->
-  <section class="hero" id="inicio">
-    <video autoplay muted loop playsinline class="video-fundo">
+  <header class="hero" id="inicio">
+    <video autoplay muted loop playsinline class="video-fundo" aria-hidden="true">
       <source src="https://www.pexels.com/pt-br/download/video/36499591/" type="video/mp4">
     </video>
     <div class="escurecer"></div>
-
     <div class="conteudo">
       <h1>Água Potável e Saneamento.</h1>
       <p>Água Potável e Saneamento Básico não deviam depender do lugar que você mora.</p>
-      <a href="#problema" class="btn">Saiba Mais</a>
+      <a href="#ods" class="btn">Saiba Mais</a>
     </div>
-  </section>
+  </header>
 
-  <!-- O PROBLEMA -->
-  <section class="secao" id="problema">
-    <h2>O problema</h2>
-    <p>
-      Abrir a torneira e sair água limpa parece normal, mas não é a realidade de
-      todo mundo. Uma em cada quatro pessoas no planeta ainda não tem acesso a
-      água potável gerenciada de forma segura, ou seja, água livre de
-      contaminação e disponível quando é preciso.
-    </p>
-    <p>
-      Sem saneamento, esgoto e lixo contaminam rios e poços. O resultado são
-      doenças que poderiam ser evitadas, crianças fora da escola e famílias
-      gastando horas por dia só para buscar água.
-    </p>
-    <p>
-      Por isso a ONU criou o <strong>Objetivo de Desenvolvimento Sustentável 6</strong>:
-      garantir água potável e saneamento para todas as pessoas até 2030.
-    </p>
-  </section>
+  <main>
 
-  <!-- DADOS -->
-  <section class="secao secao-clara" id="dados">
-    <h2>Os números no mundo</h2>
+    <!-- 1. ODS ESCOLHIDA -->
+    <section class="secao" id="ods">
+      <h2>ODS escolhida: ODS 6</h2>
+      <p>
+        Os Objetivos de Desenvolvimento Sustentável (ODS) são 17 metas criadas pela ONU em
+        2015 para acabar com a pobreza, proteger o planeta e garantir uma vida digna para
+        todos até 2030. Escolhi a <strong>ODS 6: Água Potável e Saneamento</strong>, que
+        busca garantir água e saneamento para todas as pessoas.
+      </p>
+      <p>
+        <strong>Sua importância:</strong> a água é a base da vida, e o saneamento protege
+        a água de contaminações. Sem os dois, a saúde, a educação e a economia de uma
+        comunidade ficam comprometidas. Por isso a ODS 6 está ligada a outros objetivos,
+        como saúde e bem-estar (ODS 3) e redução das desigualdades (ODS 10).
+      </p>
+    </section>
 
-    <div class="dados">
-      <div class="dado">
-        <span class="numero">2,1 bilhões</span>
-        <p>de pessoas sem acesso a água potável gerenciada de forma segura.</p>
+    <!-- 2. PROBLEMÁTICA -->
+    <section class="secao secao-clara" id="problema">
+      <h2>Problema Identificado</h2>
+      <p>
+        O problema é a <strong>falta de acesso à água potável e ao saneamento básico</strong>.
+        Ele atinge principalmente pessoas de baixa renda, comunidades rurais e periferias,
+        e faz com que o direito à água dependa do lugar onde se vive.
+      </p>
+
+      <div class="dados">
+        <div class="dado">
+          <span class="numero">2,1 bilhões</span>
+          <p>de pessoas no mundo sem água potável gerenciada de forma segura.</p>
+        </div>
+        <div class="dado">
+          <span class="numero">3,4 bilhões</span>
+          <p>de pessoas no mundo sem saneamento seguro.</p>
+        </div>
+        <div class="dado">
+          <span class="numero">34 milhões</span>
+          <p>de brasileiros sem acesso a sistemas formais de água.</p>
+        </div>
+        <div class="dado">
+          <span class="numero">+90 milhões</span>
+          <p>de brasileiros sem coleta de esgoto.</p>
+        </div>
       </div>
-      <div class="dado">
-        <span class="numero">3,4 bilhões</span>
-        <p>de pessoas sem saneamento gerenciado de forma segura.</p>
+      <p class="fonte">Fontes: OMS/UNICEF (dados de 2024) e Instituto Trata Brasil (2025).</p>
+
+      <p>
+        <strong>Por que isso importa:</strong> água contaminada causa doenças como diarreia
+        e cólera, faz crianças faltarem à escola e o esgoto sem tratamento polui rios e
+        nascentes. O Brasil tem a meta de chegar a 99% de acesso à água e 90% de coleta de
+        esgoto até 2033, mas o avanço ainda é lento.
+      </p>
+    </section>
+
+    <!-- 3. SOLUÇÕES -->
+    <section class="secao" id="solucoes">
+      <h2>Soluções propostas</h2>
+      <div class="grade">
+        <article class="solucao">
+          <h3>Ampliar redes de água e esgoto</h3>
+          <p>Investir em tubulações e estações de tratamento, começando pelos locais com menos acesso.</p>
+        </article>
+        <article class="solucao">
+          <h3>Soluções para áreas rurais</h3>
+          <p>Usar poços protegidos e filtros onde a rede não chega.</p>
+        </article>
+        <article class="solucao">
+          <h3>Combater o desperdício</h3>
+          <p>Consertar vazamentos nas redes e incentivar a economia de água nas casas.</p>
+        </article>
+        <article class="solucao">
+          <h3>Educação ambiental</h3>
+          <p>Ensinar nas escolas o descarte correto do lixo e do óleo e a importância de cuidar da água.</p>
+        </article>
       </div>
-      <div class="dado">
-        <span class="numero">354 milhões</span>
-        <p>de pessoas ainda fazem as necessidades a céu aberto.</p>
+    </section>
+
+    <!-- 4. MELHORIAS -->
+    <section class="secao secao-clara" id="melhorias">
+      <h2>Possibilidades de melhoria</h2>
+      <p>As soluções podem ser aprimoradas e gerar impactos positivos para a sociedade:</p>
+      <div class="melhorias">
+        <article>
+          <h3>Redes de água e esgoto</h3>
+          <p><strong>Como melhorar:</strong> planejar as obras por prioridade, com transparência nos gastos e parcerias entre poder público e empresas.</p>
+          <p><strong>Impacto:</strong> menos doenças e rios mais limpos.</p>
+        </article>
+        <article>
+          <h3>Áreas rurais</h3>
+          <p><strong>Como melhorar:</strong> oferecer manutenção e treinamento para as famílias cuidarem dos sistemas.</p>
+          <p><strong>Impacto:</strong> água segura e mais autonomia para as comunidades.</p>
+        </article>
+        <article>
+          <h3>Desperdício</h3>
+          <p><strong>Como melhorar:</strong> usar sensores e monitoramento digital para achar vazamentos mais rápido.</p>
+          <p><strong>Impacto:</strong> mais água disponível e contas mais baixas.</p>
+        </article>
+        <article>
+          <h3>Educação ambiental</h3>
+          <p><strong>Como melhorar:</strong> criar projetos práticos nas escolas, como campanhas de limpeza de rios.</p>
+          <p><strong>Impacto:</strong> pessoas mais conscientes e comunidades mais engajadas.</p>
+        </article>
       </div>
-    </div>
 
-    <p class="fonte">Dados de 2024. Fonte: OMS/UNICEF (JMP), relatório publicado em 2025.</p>
-  </section>
+      <p class="conclusao">
+        <strong>Conclusão:</strong> garantir água potável e saneamento é garantir saúde,
+        educação e dignidade. Cada pessoa pode ajudar economizando água, descartando o lixo
+        corretamente e cobrando melhorias na sua cidade.
+      </p>
+    </section>
 
-  <!-- METAS -->
-  <section class="secao" id="metas">
-    <h2>As metas do ODS 6</h2>
-    <p>O objetivo é dividido em seis metas principais, para cumprir até 2030:</p>
+  </main>
 
-    <ul class="metas">
-      <li><strong>6.1</strong> Acesso universal e justo à água potável e segura.</li>
-      <li><strong>6.2</strong> Saneamento e higiene para todos, acabando com a defecação a céu aberto.</li>
-      <li><strong>6.3</strong> Melhorar a qualidade da água, reduzindo a poluição.</li>
-      <li><strong>6.4</strong> Usar a água com mais eficiência e evitar a escassez.</li>
-      <li><strong>6.5</strong> Gerir os recursos hídricos de forma integrada.</li>
-      <li><strong>6.6</strong> Proteger e recuperar rios, lagos, nascentes e florestas ligadas à água.</li>
-    </ul>
-  </section>
-
-  <!-- O QUE FAZER -->
-  <section class="secao secao-clara" id="acoes">
-    <h2>O que você pode fazer</h2>
-
-    <ul class="acoes">
-      <li>
-        <h3>Economize água</h3>
-        <p>Feche a torneira ao escovar os dentes e conserte vazamentos.</p>
-      </li>
-      <li>
-        <h3>Descarte do jeito certo</h3>
-        <p>Óleo de cozinha e lixo não vão no ralo nem no rio.</p>
-      </li>
-      <li>
-        <h3>Cobre e participe</h3>
-        <p>Descubra como está o saneamento do seu bairro e cobre melhorias do poder público.</p>
-      </li>
-      <li>
-        <h3>Compartilhe a informação</h3>
-        <p>Quanto mais gente souber do problema, mais ele ganha atenção.</p>
-      </li>
-    </ul>
-  </section>
-
-  <!-- RODAPÉ -->
   <footer class="rodape">
-    <p>Projeto sobre o ODS 6 da ONU: Água Potável e Saneamento.</p>
+    <p>Projeto final de HTML e CSS sobre o ODS 6 da ONU.</p>
+    <p2> Desenvolvedor : <strong>Daniel Soares Rodrigues.</strong></p2>
     <p class="fonte">
       Fontes:
-      <a href="https://data.unicef.org/resources/jmp-report-2025/" target="_blank" rel="noopener">OMS/UNICEF JMP 2025</a> e
-      <a href="https://brasil.un.org/pt-br/sdgs/6" target="_blank" rel="noopener">ONU Brasil, ODS 6</a>.
+      <a href="https://data.unicef.org/resources/jmp-report-2025/" target="_blank" rel="noopener">OMS/UNICEF JMP 2025</a>,
+      <a href="https://brasil.un.org/pt-br/sdgs/6" target="_blank" rel="noopener">ONU Brasil, ODS 6</a> e
+      Instituto Trata Brasil (2025).
     </p>
-    <p3>Desenvolvedor :  <p2><strong>Daniel Soares Rodrigues</strong></p2></p3>
   </footer>
 
 </body>
